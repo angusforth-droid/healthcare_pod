@@ -1,0 +1,162 @@
+# HEALTHCARE & LIFE SCIENCES BRIEFING
+## Week of September 16-22, 2026
+
+---
+
+## UNITED KINGDOM
+
+**Meningitis B Vaccination Campaign**
+NHS England launched a meningitis B vaccination programme for approximately one million young people aged 17-25 across all four UK nations in response to a Kent outbreak with 29 confirmed or suspected cases and 2 deaths in March 2026; 90,000 doses administered to date with 135,000 additional doses scheduled. (BBC News)
+
+**AstraZeneca Enhertu Approval**
+NHS England approved AstraZeneca's Enhertu for metastatic HER2-low breast cancer, affecting approximately 1,000 eligible patients. (STAT News)
+
+**Thirlwall Inquiry Report on Lucy Letby**
+The Thirlwall Inquiry released an 822-page final report on Lucy Letby's crimes at Countess of Chester Hospital NHS Trust, finding systemic failures enabled the nurse to murder 7 babies and attempt to murder 7 more between 2015-2016; hospital managers dismissed consultants' concerns and police notification was delayed until May 2017. (BBC News)
+
+---
+
+## NORTHERN IRELAND
+
+**Resident Doctor Strike Action**
+Resident doctors in Northern Ireland commenced a 24-hour strike on 29 June 2026 over pay, with 92% voting in favour; the action affected Royal Victoria Hospital Belfast, Altnagelvin Hospital Londonderry, and Craigavon Area Hospital; doctor pay has decreased 20% since 2008, with 54% of penultimate and final year medical students planning to leave. (BBC News NI)
+
+**Consultant and Specialist Doctor Strike**
+Consultants and specialist doctors in Northern Ireland conducted a first-ever joint 24-hour strike on 25-26 June 2026, with 79% of consultants and 90% of SAS doctors voting yes; 1,215+ appointments were postponed or cancelled across Belfast Trust, Southern Trust, South Eastern Health Trust, Northern Trust, and Western Trust, with a second walkout scheduled for 29 June. (BBC News NI)
+
+---
+
+## UNITED STATES
+
+### Digital Health & AI
+
+**Imprivata AI Governance Survey**
+Imprivata survey found 73% of U.S. healthcare organizations deploy AI tools without formal IT approval; 27% have agentic AI in production and 44% piloting; only 17% believe existing identity approaches sufficient for AI agent security; separately, 85% of leaders report confidence in AI agent visibility yet 72% acknowledge unapproved tool deployment. (Fierce Healthcare, HealthcareDive)
+
+**Sentara Health GW RhythmX Pilot**
+Sentara Health is piloting GW RhythmX AI clinical decision support platform across 30 physicians in primary care over 90 days; GW RhythmX is deployed across 150+ health systems reaching 85 million patients. (Fierce Healthcare)
+
+**Vitality Google Gemini Expansion**
+Vitality expanded its Google Gemini-powered AI health platform into the U.S. market for employers and health plans, with 210,000+ members receiving personalized preventive care recommendations since June 2025 at a 54% completion rate. (MobiHealthNews)
+
+**Hindsait CMS ePA Approval**
+Hindsait received approval from the Centers for Medicare & Medicaid Services to participate in the CMS Health Tech Ecosystem for Electronic Prior Authorization. (PR Newswire)
+
+**Redox CMS Ecosystem Designation**
+Redox was designated as an Aligned Network within the CMS Health Tech Ecosystem for healthcare data interoperability standards compliance. (Yahoo Finance, PR Newswire)
+
+**Zocdoc API Integration Launch**
+Zocdoc opened its appointment scheduling architecture to health partners through new API-based integrations. (TechTarget)
+
+**CMS AI Prior Authorization Failures**
+The CMS AI prior authorization pilot programme revealed significant operational failures including inadequate testing, insufficient oversight, and lack of transparency in algorithm performance. (STAT News)
+
+**FDA Recruitment Drive**
+The FDA is targeting 2,000+ new hires after losing 3,500 employees during April 2025 DOGE cuts; Karim Mikhail, Director of the Center for Biologics Evaluation and Research, announced the recruitment drive. (STAT News)
+
+**Oracle VA EHR Subpoena**
+Oracle leaders Larry Ellison and Mike Sicilia were subpoenaed by the House Committee on Veterans Affairs to testify on a $17 billion contract ceiling increase for the VA Electronic Health Record Modernization programme (from $10 billion to $27 billion). (Healthcare IT News)
+
+**RWJBarnabas Health Innovation Hub**
+RWJBarnabas Health, Rutgers Robert Wood Johnson Medical School, and Amazon Web Services launched an innovation hub in New Brunswick, New Jersey to support student-led healthcare technology projects. (Healthcare IT News)
+
+**Counsel Health ACCESS Model**
+Counsel Health joined the CMS ACCESS Model to bring AI-native chronic care to Medicare beneficiaries. (Yahoo Finance)
+
+### Life Sciences & Medtech
+
+**Beta Bionics Mint Insulin Pump**
+Beta Bionics received FDA clearance for Mint, a tubeless insulin patch pump with smartphone control and three-day wear; commercial launch is planned for Q1 2027 with 1.5 million disposable unit manufacturing capacity in 2027. (MobiHealthNews)
+
+**Ultragenyx Fayuvi Gene Therapy**
+The FDA approved Ultragenyx's Fayuvi gene therapy for Sanfilippo syndrome type A on 17 September 2026, priced at $3.95 million; this is the first disease-modifying treatment for this ultra-rare childhood neurodegenerative disorder. (STAT News, Endpoints News)
+
+**Medtronic LigaSure Hugo Integration**
+Medtronic received FDA 510(k) clearance for LigaSure vessel-sealing device integrated with Hugo robotic-assisted surgery system; LigaSure has been used in 45+ million procedures globally and Hugo operates in 35+ countries. (MedTech Dive)
+
+**Johnson & Johnson Laminar Divestment**
+Johnson & Johnson divested Laminar left atrial appendage closure assets to newly formed Jaguar LAA (a partnership between Santé Ventures and former Laminar management) for an undisclosed sum, less than three years after a $400 million acquisition; the divestment follows suspension of a pivotal investigational device exemption study in mid-2025 due to device unwrapping post-implant. (MedTech Dive)
+
+**Skyhawk Therapeutics Huntington's Data**
+Skyhawk Therapeutics announced 15-month Phase 2 data for SKY-0515 (oral RNA-splicing therapy for Huntington's disease): treated patients improved 0.94 points on the Unified Huntington's Disease Rating Scale versus a 0.65-point decline in untreated controls (1.59-point difference exceeding the 1.2-point clinically meaningful threshold); mutant huntingtin protein was reduced >60% at higher doses; the Phase 3 FALCON programme is enrolling 144 participants in Australia and New Zealand and approximately 600 globally. (BiopharmaDive)
+
+**Levetiracetam Pediatric Glioma Survival**
+Researchers identified levetiracetam associated with extended overall survival in pediatric diffuse midline glioma: median 20.96 months versus 9.92 months without in a retrospective analysis across Stanford University, University of Michigan, Hamburg Hospital, and UCSF. (Nature)
+
+**Electra Therapeutics IPO**
+Electra Therapeutics completed a $350 million initial public offering on Nasdaq, becoming the 21st biotech IPO in 2026 and the 11th to raise $300+ million. (BiopharmaDive)
+
+**North Immunology Reverse Merger**
+North Immunology announced a reverse merger with Aethlon Medical to go public on Nasdaq under ticker NRTX in Q1 2027, with a $180 million private placement from Bain Capital, Janus Henderson, and Deep Track Capital. (BiopharmaDive)
+
+**Bristol Myers Squibb ADC Discontinuation**
+Bristol Myers Squibb discontinued BMS-986497/ORM-6151, a Phase 1 antibody-drug conjugate partnered with Orum Therapeutics. (Endpoints News)
+
+### Healthcare Financing & Operations
+
+**Hospital Operating Margin Decline**
+Kaufman Hall analysis of 1,300 U.S. hospitals found operating margins fell to 1.4% in July from 2.2% in May-June, with bad debt and charity care up 14% year-over-year amid an outpatient slowdown; the operating margin index stands at 1.4% calendar year-to-date and 1.1% in July, with bad debt and charity care up 16% year-to-date. (MedCity News, Fierce Healthcare)
+
+**Ascension Fiscal Year Loss**
+Ascension reported a fiscal year 2026 operating loss of $119.8 million (down from $490.9 million prior year) following the $3.9 billion AmSurg acquisition. (Healthcare Dive)
+
+**HumanaChoice and UnitedHealthcare Overcharges**
+The HHS Office of the Inspector General found HumanaChoice and UnitedHealthcare of Wisconsin jointly overcharged Medicare $180 million in 2020-2021 through upcoding (HumanaChoice $131 million, UnitedHealthcare of Wisconsin $47 million). (Healthcare Dive)
+
+**Uninsured Rate Steady**
+The U.S. Census Bureau reported the 2025 uninsured rate held steady at 7.9% (26.7 million people); employer coverage stood at 53.5%, Medicare increased 2.2 million, Medicaid declined 1.4 million, and child uninsurance was 5.8%. (Federal data release)
+
+**Physician Burnout Survey**
+A Physicians Foundation survey of 1,000 physicians found 48% made or considered major career changes due to well-being concerns; 55% experience debilitating stress and burnout. (Healthcare Dive)
+
+### Digital Health Funding & Expansion
+
+**Thatch Series C Funding**
+Thatch raised $108 million in Series C funding led by The General Partnership, Index Ventures, General Catalyst, and Andreessen Horowitz, reaching a $1 billion valuation; ICHRA-offering employers nearly doubled from 6,600 in 2025 to 12,700 in 2026, and Thatch revenue grew sevenfold in the past twelve months. (MedCity News)
+
+**Ayble Health Series A Funding**
+Ayble Health closed a $16 million Series A led by Neon with participation from Unum Ventures, Upfront Ventures, M13, Cleveland Clinic Ventures, DigiTx, and Accomplice; total raised is $27 million; partnerships include Mayo Clinic, Cleveland Clinic, Priority Health, Castlight Health, and Amazon Health; the platform covers 80 million+ patients through commercial plans and funds AI precision care expansion into autoimmune conditions. (Fierce Healthcare)
+
+**Wisp CEO Appointment and Expansion**
+Wisp appointed Keira Krausz as CEO, replacing Monica Cepak; the company announced a 2 million patient milestone and expansion into fertility, perimenopause, menopause, and longevity care; partnership with Mount Sinai in the New York area for PrEP access. (Healthcare IT News)
+
+**Walmart Pharmacist Pilot and Medicare Advantage**
+Walmart launched a six-month pilot deploying pharmacists in Health Ambassador roles at five rural U.S. stores (Lexington Tennessee, Caro Michigan, Franklin Virginia, Fort Scott Kansas, Searcy Arkansas); simultaneously, Walmart announced a partnership with SCAN Health Plan to develop a co-branded Medicare Advantage plan pending regulatory approval. (FierceHealthcare)
+
+### Public Health & Policy
+
+**Measles Outbreak Deaths**
+The Pennsylvania Department of Health confirmed a fourth measles-associated death in 2026—an 18-year-old from Mifflin County with acute disseminated encephalomyelitis; Pennsylvania reports nearly 700 measles cases, the worst outbreak since 1992; the U.S. total is approximately 3,300 cases in 2026; Pennsylvania requested emergency CDC Epi-Aid assistance while conditioning continued support on federal transparency about the four measles-related deaths. (The Guardian, STAT News)
+
+**CMS ACCESS Model Expansion**
+The Centers for Medicare & Medicaid Services announced expansion of the ACCESS (Accountable Care Collaborative for Equity and Sustainability in Specialty Care) model, a value-based payment arrangement for specialty care coordination; CMS also expanded the ACCESS Model to cover additional chronic conditions under the Medicare primary care payment model. (Modern Healthcare, Healthcare IT News)
+
+**HHS Preventive Services Task Force Appointments**
+HHS Secretary Robert F. Kennedy Jr. appointed eight new members to the U.S. Preventive Services Task Force, including pediatric hematologist Seth Corey from Cleveland Clinic as the new chair. (STAT News)
+
+**HHS Deputy Secretary Confirmation Hearing**
+Chris Klomp, HHS Deputy Secretary nominee, underwent a Senate Finance Committee confirmation hearing; Senator Elizabeth Warren questioned Klomp on voluntary drug pricing contracts. (Endpoints News)
+
+**Trump ACA Refund Announcement**
+President Trump announced $500 refunds to approximately 1 million Americans with Affordable Care Act coverage, with distribution beginning in October. (MedCityNews)
+
+**Autism Diagnosis Acceleration Initiative**
+Robert F. Kennedy Jr. announced a new autism diagnosis acceleration initiative through the Advanced Research Projects Agency for Health (ARPA-H); the related Autism Data Science Initiative (SPECTRA) was awarded $50 million to 13 projects through the NIH in June 2026. (STAT News)
+
+**Lung Cancer Genetic Variant Discovery**
+Researchers identified a rare genetic variant associated with a 25-fold increased lung cancer risk in never-smokers, with significantly higher prevalence in Southern Appalachia; findings were published in Science using the 23andMe genomic database. (STAT News)
+
+**Arben Ventures Precision Health Fund**
+Arben Ventures precision health fund announced 83 portfolio companies with four FDA clearances and $200 million follow-on funding secured. (STAT News)
+
+**CMS Pharmaceutical Pricing Exemption**
+CMS issued an internal email confirming exemption from Globe and Guard pricing demonstration programmes for pharmaceutical manufacturers willing to provide additional Medicare rebates. (Endpoints News)
+
+---
+
+## GLOBAL
+
+### Life Sciences
+
+**GSK Chimagen Acquisition**
+GlaxoSmithKline acquired a tri-specific T cell engager from China-based Chimagen Biosciences for multiple myeloma
