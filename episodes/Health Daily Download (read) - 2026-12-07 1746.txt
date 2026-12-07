@@ -1,0 +1,150 @@
+# HEALTHCARE AND LIFE SCIENCES NEWS BRIEFING
+## Week of September 2025 – January 2027
+
+---
+
+## UNITED STATES
+
+### REGULATORY & POLICY
+
+- **FDA approves Ultragenyx Pharmaceutical's Fayuvi gene therapy for Sanfilippo syndrome type A** – first approved treatment for mucopolysaccharidosis type IIIA targeting 3,000-5,000 patients in commercially addressable markets; wholesale price $3.95 million with lifetime treatment cost estimate $8 million per patient; Abeona Therapeutics receives royalties as original developer. MedCity News.
+
+- **Eli Lilly receives FDA approval for oral SERD combination therapy** – selective estrogen receptor degrader for second-line hormone receptor-positive breast cancer. Endpoints News.
+
+- **CMS releases $12 billion in withheld Medicaid supplemental funding to Texas providers** – ending funding dispute begun September 1, 2025; CMS Administrator Mehmet Oz and HHS Secretary Robert F. Kennedy Jr. resolved disagreement with Texas Health and Human Services Commission over provider tax calculations; $9.1 billion from Comprehensive Hospital Increase Reimbursement Program (CHIRP); $27 million in estimated missed payments during hold. Healthcare Dive.
+
+- **HHS Secretary Robert F. Kennedy Jr. appoints eight new members to U.S. Preventive Services Task Force** – Seth Corey from Cleveland Clinic appointed chair, filling all 16 positions after dismissing vice chairs John Wong and Esa Davis; USPSTF recommendations trigger mandatory ACA coverage for preventive services affecting millions of Americans. MedCity News.
+
+- **ARPA-H launches SPECTRA program for autism spectrum disorder** – identifying risk factors and connecting patients to interventions; submission deadlines TA 4 (October 18, 2025), TA 1&2 (December 2, 2025), TA 3 (January 18, 2027); Russell Shilling Ph.D. managing program. FierceHealthcare.
+
+- **FDA issues December 2025 guidance on oncology trial participation** – launching real-time clinical trial pilots April 2026 to address recruitment barriers; only 7% of US cancer patients enroll in trials; over 20% of oncology trials fail recruitment due to patient-trial mismatch between ClinicalTrials.gov indexing by tumor type and modern oncology organization by molecular targets. MedCity News.
+
+- **CDC health advisory September 10, 2026** – reports 17% increase in rabies-related inquiries July-August versus prior year; three beaver attacks in Maryland (one child requiring three surgeries); mass exposure at North Carolina petting zoo after skunk-infected goats exposed hundreds; fewer than 10 Americans die annually from rabies. CDC.
+
+- **California Department of Public Health issues measles exposure warning** – unvaccinated Amtrak passenger traveled through six counties (Alameda, Butte, Kern, Los Angeles, Sacramento, San Joaquin) September 10. CDC, California Department of Public Health.
+
+### HEALTH SYSTEMS & OPERATIONS
+
+- **Jennifer Eslinger appointed President and CEO of Summa Health** – effective September 21, 2025, following 2024 acquisition by General Catalyst through Health Assurance Transformation Company (HATCo); Summa Health system value $2.2 billion; 2024 operating loss $8.1 million. Fierce Healthcare.
+
+- **Rutgers University and RWJBarnabas Health partner with Amazon Web Services** – establishing healthcare innovation hub in New Jersey; 4-10 week rapid prototyping projects for undergraduate to doctoral students; inaugural cohort includes up to five interdisciplinary teams focusing on clinical decision-making tools and student health. Fierce Healthcare.
+
+- **Texas Supreme Court permits medically fragile one-month-old Rumi to relocate from Texas to Los Angeles** – for cardiac surgery for hypoplastic left heart syndrome; biological parents Naghsheen Gilkar and Omar Ahmed permitted transfer over surrogate McKenna West's objection; Texas Attorney General Ken Paxton intervened. Guardian.
+
+### DIGITAL HEALTH & AI
+
+- **Cognita Imaging wins FDA contract to develop LLM testing methodologies for radiology AI** – $1.29 million contract; 18-month duration to establish evaluation standards for large language models assessing radiology AI systems. MedTech Dive.
+
+- **Luma Health expands Navigator agent capabilities for agentic outreach workflows** – including rebooking missed appointments, closing care gaps, and referral scheduling; customers saved 130,000+ hours in 2026; Chief Product & Technology Officer Marcelo Oliveira announced expansion. Fierce Healthcare.
+
+- **Hello Patient acquires Converse Health** – expanding front-office AI agents handling referrals and fax intakes. Fierce Healthcare.
+
+- **Sleep Number expanding smart bed technology into healthcare settings** – deploying as clinical monitoring device. CNN.
+
+- **Change Healthcare clearinghouse redundancy analysis** – two years after February 2024 cyberattack, healthcare infrastructure remains vulnerable; over one-third of providers still locked into single-clearinghouse contracts despite Change Healthcare processing $1.5 trillion in annual claims; Blue Cross Blue Shield plans across 12+ states maintain exclusive routing dependencies; HHS and Senate Finance Committee (Ron Wyden) oversight ongoing. MedCity News.
+
+### LIFE SCIENCES & RESEARCH
+
+- **Roche and Genentech open Roche Genentech Innovation Center Boston** – at Harvard University's Enterprise Research Campus in Allston with 95,000 sq ft capacity for 500 employees, consolidating R&D teams on cardiovascular, renal and metabolic diseases. MobiHealthNews.
+
+- **Telix Pharmaceuticals acquiring ITM Isotope Technologies Munich SE** – minimum $1.65 billion plus up to $700 million contingent on regulatory and sales milestones; consolidates radiopharmaceutical players competing against Novartis market dominance in targeted cancer therapies. STAT News.
+
+- **Oura Health files for IPO targeting $2.2 billion valuation** – 50 million shares priced $40-$44 per share; nine-month revenue (ended June 30): $1.21 billion (74% YoY increase); net income: $60.8 million; paid members: 5 million (doubled YoY); rings sold: 3.1 million (vs 1.8 million prior year); Dexcom holds $75 million strategic investment; listing planned on Nasdaq under ticker OURA. MobiHealthNews.
+
+- **MozartAI raises $10 million seed funding** – deploying healthcare workflow automation and AI solutions. Dealroom.
+
+---
+
+## UNITED KINGDOM
+
+### POLICY & PUBLIC HEALTH
+
+- **UK government announces first decade-long revision to school food standards in England** – mandating increased fruit, vegetables, fibre-rich proteins, and whole grains; Jamie Oliver's 20-year campaign cited as catalyst; School Food Project partnership will monitor implementation. Guardian.
+
+- **NHS England rolls out Martha's Rule nationwide across all hospital emergency departments** – following eight-month pilot at seven trusts; patients, families, and staff can call dedicated number to trigger urgent clinical reviews if patient condition deteriorates; rollout complete by March 2028; pilot phase recorded 69 calls at seven A&E departments; inpatient wards received nearly 20,000 calls with 75% from families. NHS England, King's College Hospital London, Gloucester Royal Hospital. BBC News.
+
+- **UK Health Security Agency and University of Oxford researchers identify genetic mechanism behind March 2026 Kent meningitis B outbreak** – bacterium acquired genetic material through horizontal gene transfer creating novel strain; two deaths, nine intensive care admissions, 20+ infections at Club Chemistry nightclub, Canterbury; one-off MenB vaccination programme launched for university entrants with doses available until 31 December 2026 and second doses until 31 March 2027. UKHSA, University of Oxford, University College London, University of Kent, Queen Elizabeth's Grammar School Faversham. BBC News.
+
+### HEALTH OUTCOMES & RESEARCH
+
+- **Smoking cessation integrated into NHS cancer pathways** – cost-effectiveness analysis by Manchester Foundation Trust demonstrates smoking cessation at cancer diagnosis achieves £2,606 per QALY (lung cancer), £5,495 per QALY (head and neck), £4,055 per QALY (general cancer), dominant for kidney cancer; extends life 2-8 months; 57,200 smoking-caused cancer cases in UK annually. The Lancet.
+
+- **Rethink Mental Illness analysis of NHS data reveals adults with severe mental illness die 15-20 years earlier** – 4.8x more likely to die before 75 than general population; Royal College of Psychiatrists, Department of Health and Social Care committed to new service framework and 100 community mental health centres. Guardian.
+
+- **UK-wide cross-sectional survey of 3,255 community-dwelling adults** – examining self-care engagement found significant demographic disparities: adults 65+ showed higher self-care confidence (aOR=3.22) and healthy lifestyle engagement (aOR=2.96); males reported lower self-care confidence than females (aOR=0.79); Black British participants more likely to have self-care knowledge confidence (aOR=1.99) but less likely to seek health information (aOR=0.56); barriers included financial constraints (53%), lack of time (47%), low self-efficacy (22%), minimal pharmacist utilisation (1.3%), low digital resource uptake (9.7%). Self-Care Forum, Pfizer (funding). BMJ Open.
+
+- **Protocol for prospective observational cohort study at Freeman Hospital (Newcastle upon Tyne)** – evaluating remote monitoring feasibility for detecting rheumatoid arthritis flare during DMARD tapering; target recruitment 100 adults with 12-month follow-up using wrist-worn accelerometers and weekly patient-reported outcomes via RA-FQ. JMIR Research Protocols.
+
+### SOCIAL CARE
+
+- **LGBT Foundation and Manchester Council opening Kindred House** – England's first LGBTQ+-focused extra-care housing for over-55s with 80 apartments and 24/7 specialist care, opening 2027. BBC News.
+
+### CONSUMER HEALTH
+
+- **Dyson launches premium electric toothbrush CameraJet** – priced at £419.99 featuring AI-powered camera technology and water jet cleaning; experienced early supply issues and component problems in initial batches. The Guardian.
+
+---
+
+## GERMANY
+
+### DIGITAL HEALTH INFRASTRUCTURE
+
+- **Germany's nationwide rollout of elektronische Patientenakte (ePA) opt-out electronic patient record** – launched January 2025; qualitative study of 49 healthcare professionals (August-December 2025) identified facilitators (leadership engagement, intuitive interface, reduced redundant diagnostics) and barriers (technical instability, heterogeneous system functionality, limited interoperability, insufficient patient awareness). Journal of Medical Internet Research.
+
+- **Cross-sectional online survey of 458 German physiotherapists** – (March-May 2025) found only 6.6% had prior teletherapy experience; primary barriers: integration into daily practice, unclear legal frameworks, inadequate digital infrastructure; facilitators: further training, peer support, guidance from German Association for Musculoskeletal Therapy and health insurers. JMIR Form Res.
+
+### DIGITAL HEALTH SOLUTIONS
+
+- **Munich Re HealthTech implemented Oracle AI solutions** – enhancing insurance analytics capabilities. MedTech Dive.
+
+---
+
+## FRANCE
+
+### PUBLIC HEALTH
+
+- **School-based HPV vaccination campaign in Nouvelle-Aquitaine region** – reopened digital consent platform January 20–March 10, 2025, recovering 1,506 additional parental consents and vaccinating 10,607 seventh-grade students by end of school year. Infectious Diseases Now.
+
+---
+
+## AFRICA
+
+### REGULATORY
+
+- **African Medicines Agency completed pilot programme evaluating 24 medicinal products** – 12 received positive regulatory opinions with 58% achieving full national reliance and median 77 working days to registration across African countries. British Journal of Clinical Pharmacology.
+
+---
+
+## SOUTH KOREA
+
+### DIGITAL HEALTH EXPANSION
+
+- **Massive Bio expanded operations into South Korea** – as part of Asia-Pacific market strategy. BioSpectrum Asia.
+
+---
+
+## INDIA
+
+### DIGITAL HEALTH INNOVATION
+
+- **Periwinkle Technologies (Pune-based company) showcased cervical cancer detection innovation** – at BRICS forum, positioning Indian-developed diagnostic solution for international recognition and market expansion across emerging markets. The Tribune.
+
+---
+
+## GLOBAL
+
+### POLICY & STANDARDS
+
+- **World Health Organization and International Society of Pharmacovigilance released updated pharmacovigilance curriculum** – expanding 2014 version from 15 to 26 chapters, 40 to 125 practical tasks, 260 to 469 references; 82 international contributors; new topics include advanced therapies, antimicrobial resistance, artificial intelligence, real-world evidence, and patient engagement. Drug Safety.
+
+- **Jehovah's Witnesses Governing Body announced partial revision to blood transfusion prohibition** – now permitting members to receive blood-derived products (plasma, platelets, red and white blood cells) while maintaining whole blood ban; represents second major policy revision in 2025; 1.3 million US members, 9.2 million worldwide. STAT News.
+
+### DIGITAL HEALTH RESEARCH
+
+- **Systematic review of 13 studies (3,002 patients across 8 countries)** – identified 19 facilitators and 15 barriers to digital health technology adoption for chronic kidney disease self-management; top facilitators: simple user interface (9 studies), family/peer support (8 studies), convenient access (5 studies); top barriers: low health literacy (6 studies), poor economic status (6 studies), advanced age (5 studies). Journal of Medical Internet Research.
+
+- **Longitudinal computational analysis of r/hemorrhoids Reddit community (2013-2022)** – examined 9,954 posts (refined to 3,746 high-quality posts); emotional distribution: 33.29% neutral with significant negative affect; posts expressing fear and sadness generated highest engagement (mean 7.06 and 7.03 comments respectively). Journal of Medical Internet Research.
+
+- **Feasibility study of passive GPS tracking of older adults' life space** – using personal mobile phones; 82 participants (mean age 74.5 years) tracked for 2 weeks in 2023-2024 with 92.7% completion rate; median daily maximum distance from home: 6.6 km (IQR 1.3-15.5); significant variation by demographics: adults <70 years 154.5 vs 58.1 km² (P=.04); Black participants 179.3 vs 62.8 km² (P=.03); income >$75k 145.5 vs 25.5 km² (P=.001). JMIR Formative Research.
+
+- **
