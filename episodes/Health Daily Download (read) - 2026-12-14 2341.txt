@@ -1,0 +1,120 @@
+# HEALTHCARE AND LIFE SCIENCES BRIEFING
+## Week of [Current Period]
+
+---
+
+## UNITED KINGDOM
+
+- County Durham and Darlington Foundation Trust admitted 20 women underwent unnecessary mastectomies; 315 of 514 reviewed patients harmed (77 significantly), 1 death; National Crime Agency, Durham Police, CQC, and NHS England investigating potential expansion to 10,000 cases from 2015 onwards. BBC News.
+
+- Cascader, AI spinout from Moorfields Eye Hospital, completed seed funding round. HTN Health Tech News.
+
+- Heidi Health closed $100M Series C at $900M valuation plus $240M nondilutive revenue-share financing from General Catalyst; cumulative raise since 2021 ~$440M; platform serves Cambridge University Hospitals NHS Foundation Trust and multiple Australian and New Zealand health systems. MobiHealthNews.
+
+- UK health systems removing desflurane from formularies; American Society of Anesthesiologists and World Federation of Societies of Anesthesiologists issued recommendations to discontinue central nitrous oxide piping systems in hospitals, replacing with portable e-cylinders; desflurane has 100-year Global Warming Potential of 2,540. MobiHealthNews.
+
+---
+
+## UNITED STATES
+
+### Digital Health and AI (Priority Focus)
+
+- Epic Systems paused most technology development for six weeks to prioritize cybersecurity; participating in Anthropic's Project Glasswing using Claude AI to identify vulnerabilities; Chief Security Officer Stirling Martin confirmed deployment of higher-than-usual urgent security fixes this year. Fierce Healthcare.
+
+- U.S. Department of Veterans Affairs awarded Abridge AI enterprise contract for ambient scribe technology across all VA medical centers with $775.72 million ceiling over five years; Abridge operational at 75+ VA medical centers, expanding to 130+ via Rise8 and Thoughtworks Federal partnership; phased rollout to all VA Patient Aligned Care Team Primary Care Providers as of June 2026; integrated into VistA/CPRS and Oracle Federal EHR systems. Healthcare IT News.
+
+- Pelago expanding AI-enabled digital therapeutics platform from substance use disorder care into mental health and behavioral addictions treatment; clinical AI agent Sona performs intake and triage; observational studies of 9,000+ conversations show nearly 50% of participants with clinical-range depression/anxiety improved by ≥5 points on PHQ9/GAD7 within one month; members reported 20-25% fewer poor mental health days monthly; Sona detects suicidal ideation at ~20% vs. 10% via PHQ9 questionnaire; platform launches to employers and payers in November 2026. Fierce Healthcare.
+
+- Anthropic launched Claude Opus 5.5 with enhanced biology capabilities and integrated safeguards, undergoing external evaluation by Frontier Design and METR; expanded Life Sciences Verification Program requires credential review and ethical oversight; partnership with OpenEvidence targets ~100 low- and middle-income countries. MobiHealthNews.
+
+- August AI launched direct-to-consumer telehealth services at $39/month membership (August Care) following stealth-mode operation of global AI chatbot used by 9 million people across 160 countries; raised $3 million backed by Accel; AI trained on 300 million patient interactions, scores 100% on USMLE. Fierce Healthcare.
+
+- Epocrates integrated ScriptSave's real-time prescription pricing into clinician workflows, enabling physicians to view medication costs at point-of-prescribing. Business Wire.
+
+- CertifyOS launched National Shared Credentialing Program consolidating provider credentialing across multiple health plans with initial participants UnitedHealthcare, Cigna, and Centene; platform projects 1.4-2 million providers credentialing annually and 75% cost reduction in national credentialing spending if fully unified. Fierce Healthcare.
+
+- Neuralink demonstrated its N1 brain-computer interface enabling Terry, a third VOICE study participant with bulbar-onset ALS, to communicate via computer-generated speech modeled on his pre-disease voice; UC Davis Health achieved 97.5% accuracy decoding speech using four electrode arrays. MobiHealthNews.
+
+- Health Care Without Harm published U.S. Artificial Intelligence Procurement Guide enabling healthcare organizations to demand environmental transparency from AI vendors through 10 environmental disclosure questions; guide references Sustainably Advancing Health AI (SAHAI) Framework published in The National England Journal of Medicine by Stanford and Cornell Tech researchers; over 940 U.S. companies validated science-based targets through SBTi. Fierce Healthcare.
+
+- Penn State researchers published findings showing large language models would allocate donor kidneys with deterministic recommendations even when abstention permitted, rarely selecting against majority choices, potentially failing to capture moral plurality. STAT News.
+
+- Federal AI experiment program launching to transform chronic care management targeting heart failure patients; success depends on physician and patient acceptance. Endpoints News.
+
+### Healthtech and Health Systems
+
+- Teal Health raised $22 million Series A funding led by .406 Ventures with participation from Emerson Collective, Forerunner, Serena Ventures, and MPower Partners, bringing total funding to $45 million; FDA-authorized at-home HPV cervical cancer self-collection device demonstrates 96% sensitivity; payers include Aetna, Cigna, Blue Cross Blue Shield, UnitedHealthcare; 67% of Teal users behind on screening; cancer detection rate 5x higher than general population; mandatory insurance coverage effective January 2025. MobiHealthNews.
+
+- DexCare acquired care coordination company Mila Health. Health Tech World.
+
+- Corridor raised $25 million seed funding to build health benefits brokerage platform for small and medium-sized businesses. TechCrunch.
+
+- Wake County Board of Commissioners voted 5-2 to approve Atrium Health's acquisition of WakeMed Health following four months of community consultation; $2 billion Atrium investment over 15 years; $150 million Wake County Whole Health Program. Healthcare Dive.
+
+- Heidi Overton nominated as FDA Commissioner; confirmation hearing before Senate health committee; agency lost ~3,500 employees in April 2025 layoffs; more Phase 1 trials now initiate in China than US. STAT News.
+
+### Regulatory and Policy
+
+- Senators Mark Warner and Ron Wyden reintroduced Health Infrastructure Security and Accountability Act (HISAA) on September 17 mandating federal cybersecurity standards for healthcare providers, health plans, clearinghouses, and business associates; allocates $1.3 billion funding: $800 million for rural and underserved hospitals over two years, $500 million to incentivize enhanced cybersecurity; establishes $5,000 daily fines for non-compliance; targets 2,000 rural and urban safety-net hospitals. Healthcare IT News.
+
+- CMS posted preliminary 2027 Medicare clinical diagnostic laboratory test payment rates implementing PAMA-mandated reductions; estimated $1 billion annual savings; 1,200 tests facing cuts; 775 tests subject to maximum 15% reduction in 2027; American Clinical Laboratory Association contests methodology. Medtech Dive.
+
+- Trump administration announced most-favored-nation pricing agreements with 26 pharmaceutical companies (9 mid-size firms added most recently); Mass General Brigham study found MFN deals could reduce projected Medicare savings by nearly 80%; GLOBE and GUARD models projected to save Medicare $11.6 billion annually (16-18% reduction); only 92 brand-name drugs (12% of 800) available on TrumpRx as of mid-July; Pfizer lists only 30 of 178 branded drugs on platform. BiopharmaDive.
+
+- Office of Management and Budget head Russell Vought pushed President Trump to sign executive order establishing political appointee commission to review all NIH grants; bipartisan Congressional lawmakers immediately opposed. STAT News.
+
+- Health Secretary Robert F. Kennedy Jr. appointed pediatric neurologist John Gaitanis as chair of Interagency Autism Coordinating Committee overseeing ~$2 billion in autism research; Gaitanis co-founded Meadow Biosciences, telehealth startup promoting leucovorin for autistic children. STAT News.
+
+- Medicare Payment Advisory Commission Chair Dr. Amol Navathe defended MedPAC research methodology asserting Medicare Advantage plans cost 14% more ($76 billion annually) than traditional Medicare at Better Medicare Alliance industry event; House Ways and Means Committee advanced party-line bill requiring dual MedPAC analyses. Healthcare Dive.
+
+### Public Health
+
+- Suicide ranked 7th leading cause of death for men and 2nd for ages 10-24 in 2024 (1.6% of all deaths); firearm-related suicides increased disproportionately among Black Americans. CDC/STAT News.
+
+- CDC updated measles dashboard excluding four Pennsylvania deaths from official counts; Pennsylvania has 731 confirmed cases; hospitalization rate 1 in 5 cases; measles mortality rate 1-3 per 1,000 cases; vaccine severe side effects 1-2 per million doses; Pennsylvania established 100+ pop-up vaccination clinics. The Guardian.
+
+### Medical Devices
+
+- Cordis received FDA approval for Selution SLR, sirolimus-coated drug-eluting balloon for treating coronary in-stent restenosis; first sirolimus balloon approved in U.S. market; target lesion failure rate 15.2% (Selution SLR) vs 13.5% (standard care) in all patients, meeting noninferiority endpoint. Medtech Dive.
+
+- XCath achieved world's first successful telerobotic neurosurgery when neurosurgeon Vitor Mendes Pereira operating from Hospital Medica Norte in Santiago, Panama remotely performed mechanical thrombectomy on Felipe Rios Mendoza 150 miles away; 68-year-old stroke patient recovered full speech and movement within two hours; FDA awarded up to $175.3 million to universities and companies including Siemens Healthineers and Philips to develop long-distance thrombectomy robots; urologist Vipul Patel completed transatlantic prostatectomy from Florida on patient in Angola using MicroPort MedBot's Toumai platform in June 2025; FDA granted XCath breakthrough status for Iris robot; over 20 million surgeries performed by Intuitive's da Vinci systems over 30 years; approximately 5,000 remote surgeries performed globally to date; more than 185 robotic telesurgeries with SSi Mantra system; over half of Americans live more than one hour from stroke centers capable of thrombectomy. STAT News.
+
+- CVRx announced John Landry as new CFO effective October 12, 2026, replacing Jared Oasheim; Landry joins from Nyxoah where he served as CFO; previously CFO at Vapotherm; CVRx cut full-year revenue guidance in August 2026 due to rapid hiring straining onboarding; activist investor Pointillist Family Office called for board to initiate sale process citing "three guidance resets in three years." Dive Brief.
+
+### Litigation
+
+- Florida Attorney General James Uthmeier sued Eli Lilly, Novo Nordisk, Sanofi, CVS Caremark, Express Scripts, Optum Rx, Zinc Health Services, Ascent Health Services, and Emisar Pharma Services in 11th Judicial Circuit Court alleging collusion to artificially inflate insulin prices; complaint cites $210 rebate per $280 Humalog vial (75% of list price) and notes three defendants produce 90% of global insulin supply. FierceHealthcare.
+
+---
+
+## GLOBAL (MULTI-REGION)
+
+### Life Sciences
+
+- Roche announced Phase 2 trial data for enicepatide (acquired from Carmot Therapeutics) demonstrating efficacy in overweight patients with diabetes. Endpoints News.
+
+- Vertex Pharmaceuticals announced positive interim data for inaxaplin showing improved urine biomarkers across two kidney disease patient populations ahead of key 2027 readout. Endpoints News.
+
+- Viking Therapeutics announced Phase 2 trial results for VK2735 dual GLP-1/GIP receptor agonist obesity drug; 180 participants achieved 16-19% weight loss during induction phase and maintained 82-97% of weight loss on biweekly or monthly maintenance dosing over 12 weeks; 90% average maintenance on biweekly dosing, 85% on monthly dosing; 5 discontinuations due to adverse events; Viking stock rose 36%. Biopharmadive.
+
+- Enveda Biosciences raised $311 million in Series E funding led by Catalio Capital Management with participation from Surveyor Capital, T. Rowe Price, and Lux Capital; company has three drug candidates in human clinical testing: ENV-294 (atopic dermatitis/asthma, Phase 2), ENV-308 (obesity, early-stage), ENV-6949 (inflammatory bowel disease), and is evaluating 17 programs total. BiopharmaDive.
+
+- Roivant Sciences reported Phase 2b clinical trial failure for FcRn inhibitor candidate in lupus, announced September 23, 2026. Endpoints News.
+
+- Celldex announced Phase 3 trial results for barzolvolimab in chronic spontaneous urticaria meeting primary endpoints but disclosing two anaphylaxis cases; stock declined 13%; ~2,000 patients enrolled; 50% achieved complete response vs. 15-18% placebo; peak sales forecast $4.8 billion. Biopharm Dive.
+
+- Nine European pharmaceutical board chairs—AstraZeneca, Boehringer Ingelheim, Chiesi Group, Ipsen, GSK, Novo Nordisk, Novartis, Roche, Sanofi—issued open letter to European Commission calling for policy reforms to reverse biotech decline; Europe's share of global pharma R&D declined from 43% (1990) to 31% (2026); Europe's share of commercial clinical studies halved to 9%; U.S. and China combined attracted over $600 billion in pharmaceutical investment in past two years; China announced plans to claim 25% of first-in-class drugs in new five-year plan. Dive Brief.
+
+- Syneos Health opened its largest Asia-Pacific life sciences and technology hub in Hyderabad, India, consolidating regional operations and serving as a centre of excellence for CRO/CDMO services. The Times of India.
+
+---
+
+## CHINA
+
+- EAGLE AI model for esophageal cancer screening from noncontrast CT validated across 12 centers in China, Czech Republic, Australia; Sun Yat-sen University Cancer Center and Sichuan Cancer Hospital achieved 98.5% specificity, 90.0% sensitivity for cancer detection, 52.5% for precancerous lesions in 80,612 patients. Nature Medicine.
+
+---
+
+## SOUTH KOREA
+
+- HERBOT phase 1b/2 
